@@ -21558,6 +21558,12 @@
    "s": "f",
    "t": "Electrical Technician & Assembly"
   },
+  "workday:kla:2643880": {
+   "f": "2026-11-29",
+   "l": "2026-11-29",
+   "s": "f",
+   "t": "Assembler"
+  },
   "workday:kla:2643893": {
    "f": "2026-11-25",
    "l": "2026-11-29",
@@ -21593,6 +21599,12 @@
    "l": "2026-11-29",
    "s": "f",
    "t": "Consumables Engineering Project Manager"
+  },
+  "workday:kla:2644139": {
+   "f": "2026-11-29",
+   "l": "2026-11-29",
+   "s": "f",
+   "t": "Customer Support Engineer"
   },
   "workday:marvell:2603477": {
    "f": "2026-11-23",
