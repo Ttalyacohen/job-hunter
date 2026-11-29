@@ -20922,6 +20922,12 @@
    "s": "f",
    "t": "Analytical Chemistry Lab Engineer"
   },
+  "workday:intel:JR0289113": {
+   "f": "2026-11-29",
+   "l": "2026-11-29",
+   "s": "f",
+   "t": "System Engineering student for Intel Kiryat Gat"
+  },
   "workday:intel:JR0289115": {
    "f": "2026-11-23",
    "l": "2026-11-28",
@@ -23279,6 +23285,12 @@
    "l": "2026-11-29",
    "s": "f",
    "t": "Senior Software Engineer - Embedded CPU SDK"
+  },
+  "workday:nvidia:JR2024804": {
+   "f": "2026-11-29",
+   "l": "2026-11-29",
+   "s": "r",
+   "t": "Software Developer - Networking"
   },
   "workday:nvidia:JR2024832": {
    "f": "2026-11-23",
