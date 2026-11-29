@@ -10992,6 +10992,12 @@
    "s": "f",
    "t": "CPU Verification Engineer"
   },
+  "generic:apple:1308b77a43b0ea51": {
+   "f": "2026-11-29",
+   "l": "2026-11-29",
+   "s": "f",
+   "t": "Junior Design Verification Engineer"
+  },
   "generic:apple:1b4ed7c8ac724a36": {
    "f": "2026-11-23",
    "l": "2026-11-29",
@@ -13325,6 +13331,12 @@
    "l": "2026-11-29",
    "s": "f",
    "t": "Software Engineer (Agent Hub)"
+  },
+  "greenhouse:appsflyer:8964692002": {
+   "f": "2026-11-29",
+   "l": "2026-11-29",
+   "s": "f",
+   "t": "Data Engineer"
   },
   "greenhouse:astera-labs:4586713005": {
    "f": "2026-11-23",
