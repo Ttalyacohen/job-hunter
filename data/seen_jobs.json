@@ -24102,6 +24102,12 @@
    "s": "f",
    "t": "BlueField Platform Technical Lead"
   },
+  "workday:nvidia:JR2029308": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Manager, Software Verification"
+  },
   "workday:nvidia:JR2029393": {
    "f": "2026-11-23",
    "l": "2026-11-30",
@@ -24341,6 +24347,12 @@
    "l": "2026-11-30",
    "s": "f",
    "t": "Software Networking Engineer"
+  },
+  "workday:nvidia:JR2030312": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Senior System Software Performance Engineer"
   },
   "workday:nvidia:JR2030392": {
    "f": "2026-11-26",
