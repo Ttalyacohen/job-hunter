@@ -18606,6 +18606,12 @@
    "s": "f",
    "t": "EHS specialist - Safety Officer"
   },
+  "lever:mobileye:050c9118-b8bd-42c7-9a5d-bf0ef7e6a196": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Senior Full Stack Developer"
+  },
   "lever:mobileye:0540e217-a692-4847-8c81-46d1c9c02c6e": {
    "f": "2026-11-23",
    "l": "2026-11-30",
@@ -23204,7 +23210,7 @@
   },
   "workday:nvidia:JR2022964": {
    "f": "2026-11-24",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Senior Global Capacity Planner"
   },
