@@ -14586,6 +14586,18 @@
    "s": "f",
    "t": "Principal EPM"
   },
+  "greenhouse:astera-labs:4759277005": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Principal Design Verification Engineer- SerDes/PHY IP"
+  },
+  "greenhouse:astera-labs:4759280005": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Principal PCS/PMA RTL Design Engineer"
+  },
   "greenhouse:augury:7809130002": {
    "f": "2026-11-23",
    "l": "2026-11-30",
@@ -17831,6 +17843,12 @@
    "l": "2026-11-30",
    "s": "f",
    "t": "Senior Machine Learning Engineer"
+  },
+  "greenhouse:riskified:8960596002": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Fraud Data Analyst"
   },
   "greenhouse:riskified:8961781002": {
    "f": "2026-11-25",
