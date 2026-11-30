@@ -14580,6 +14580,12 @@
    "s": "f",
    "t": "Product Management and Product Marketing, AVP (Associate Vice President)"
   },
+  "greenhouse:astera-labs:4759254005": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Principal EPM"
+  },
   "greenhouse:augury:7809130002": {
    "f": "2026-11-23",
    "l": "2026-11-30",
@@ -14657,6 +14663,12 @@
    "l": "2026-11-30",
    "s": "f",
    "t": "Field Engineer"
+  },
+  "greenhouse:augury:8965926002": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Marketing Operations, Senior Manager"
   },
   "greenhouse:axonius:7792094003": {
    "f": "2026-11-23",
@@ -20792,7 +20804,7 @@
   },
   "workday:flex:WD230276": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Systems Engineer"
   },
@@ -20804,13 +20816,13 @@
   },
   "workday:flex:WD232332": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Program Administrator"
   },
   "workday:flex:WD233457": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Material Planning Analyst"
   },
@@ -20822,7 +20834,7 @@
   },
   "workday:flex:WD233534": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Engineering Account Manager"
   },
@@ -20834,7 +20846,7 @@
   },
   "workday:flex:WD234348": {
    "f": "2026-11-25",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Material Quotation Analyst"
   },
@@ -20864,7 +20876,7 @@
   },
   "workday:ge-healthcare:R4045017": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Senior System Engineer"
   },
@@ -20894,7 +20906,7 @@
   },
   "workday:ge-healthcare:R4045928": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "n",
    "t": "Algorithm Software Engineer"
   },
@@ -20924,7 +20936,7 @@
   },
   "workday:ge-healthcare:R4046372": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Clinical AI Annotator- Part time"
   },
@@ -20978,7 +20990,7 @@
   },
   "workday:ge-healthcare:R4048432": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "V&V Intern"
   },
@@ -21026,7 +21038,7 @@
   },
   "workday:ge-healthcare:R4049718": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Warehouse Associate"
   },
@@ -21974,7 +21986,7 @@
   },
   "workday:medtronic:R66899": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Manufacturing Supervisor"
   },
@@ -21986,7 +21998,7 @@
   },
   "workday:medtronic:R74585": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Senior Digital Product Manager – SW Platform"
   },
@@ -22058,7 +22070,7 @@
   },
   "workday:medtronic:R78369": {
    "f": "2026-11-23",
-   "l": "2026-11-29",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Junior Engineering Technician - temporary position (1-year contract)"
   },
