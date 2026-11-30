@@ -91,9 +91,9 @@
  ],
  "gemini": {
   "calls": {
-   "gemini-3.5-flash-lite": 5
+   "gemini-3.5-flash-lite": 1
   },
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "exhausted": [],
   "unavailable": []
  },
