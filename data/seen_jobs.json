@@ -7008,6 +7008,12 @@
    "s": "d",
    "t": "Cloud Software Engineer, Annapurna Labs"
   },
+  "amazon:amazon:10615294": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Sr. Technical Account Manager (Israel), EMEA Israel"
+  },
   "amazon:amazon:10616087": {
    "f": "2026-11-28",
    "l": "2026-11-30",
@@ -16112,7 +16118,7 @@
   },
   "greenhouse:jfrog:8255858": {
    "f": "2026-11-23",
-   "l": "2026-11-26",
+   "l": "2026-11-30",
    "s": "f",
    "t": "Developer Support Engineer (EMEA Shift)"
   },
@@ -19475,6 +19481,12 @@
    "l": "2026-11-29",
    "s": "f",
    "t": "Physical Design  Backend Engineer"
+  },
+  "lever:mobileye:babc54fb-939c-44a4-ba19-fa39b10d6831": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "r",
+   "t": "Data Scientist"
   },
   "lever:mobileye:be730214-2c22-4acf-aff9-422fb6823f3e": {
    "f": "2026-11-30",
