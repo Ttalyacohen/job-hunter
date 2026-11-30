@@ -12228,6 +12228,12 @@
    "s": "f",
    "t": "Head of Revenue Operation Permanent | Israel"
   },
+  "generic:hibob:66e392ef3163584b": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Sales Manager, Customer Growth – Mid-Market Permanent | United Kingdom"
+  },
   "generic:hibob:6b4483fb534005e2": {
    "f": "2026-11-23",
    "l": "2026-11-30",
@@ -24149,6 +24155,12 @@
    "l": "2026-11-30",
    "s": "f",
    "t": "Senior Firmware Engineer"
+  },
+  "workday:nvidia:JR2028785": {
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "s": "f",
+   "t": "Senior Chip NPI and MP Manufacturing Controller"
   },
   "workday:nvidia:JR2028807": {
    "f": "2026-11-23",
