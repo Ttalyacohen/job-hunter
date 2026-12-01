@@ -21594,6 +21594,12 @@
    "s": "f",
    "t": "Senior AI Algorithms & GPU Performance Engineer"
   },
+  "workday:intel:JR0289420": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "CPU Physical Design Engineer"
+  },
   "workday:intel:JR0289426": {
    "f": "2026-11-24",
    "l": "2026-12-01",
@@ -23261,6 +23267,12 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Senior Synthesis CAD Engineer"
+  },
+  "workday:nvidia:JR2019514": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "AI Engineering Platform Development Engineer"
   },
   "workday:nvidia:JR2019516": {
    "f": "2026-11-30",
