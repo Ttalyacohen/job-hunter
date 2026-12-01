@@ -11250,11 +11250,23 @@
    "s": "f",
    "t": "Careers"
   },
+  "generic:cyberark:01224bad1806e1f3": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "About Us"
+  },
   "generic:cyberark:04be018fedd22e0a": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Cortex XSOAR"
+  },
+  "generic:cyberark:07c85e08d95bf4b1": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Trust Center"
   },
   "generic:cyberark:0a497c2509ff8e9f": {
    "f": "2026-11-23",
@@ -11280,6 +11292,12 @@
    "s": "f",
    "t": "Cloud Security"
   },
+  "generic:cyberark:1210170b7542e1f6": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Secure Remote Workforce"
+  },
   "generic:cyberark:1605610729a0bdf1": {
    "f": "2026-11-23",
    "l": "2026-12-01",
@@ -11304,6 +11322,12 @@
    "s": "f",
    "t": "Products A-Z"
   },
+  "generic:cyberark:2090bc3804026576": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Simplify Your SD-WAN"
+  },
   "generic:cyberark:2482419bb7149a38": {
    "f": "2026-11-23",
    "l": "2026-12-01",
@@ -11321,6 +11345,12 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Infographic Complete User Journey with Identity Security"
+  },
+  "generic:cyberark:27dc49ce087083af": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Prisma® Cloud Secure any cloud Secure cloud native applications across the full "
   },
   "generic:cyberark:2da5a7ca111175e1": {
    "f": "2026-11-23",
@@ -11352,17 +11382,35 @@
    "s": "f",
    "t": "Documents"
   },
+  "generic:cyberark:4348ce21e3d1b196": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Discover Threat Intelligence"
+  },
   "generic:cyberark:4356d35ed53943b2": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Cortex XSIAM"
   },
+  "generic:cyberark:43c10ac5878f339b": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Discover ML-Powered NGFW"
+  },
   "generic:cyberark:44fdb277e82dfad2": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Strengthen Your Defenses"
+  },
+  "generic:cyberark:454c935d209eee5c": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Meet Compliance"
   },
   "generic:cyberark:4648780703057ed1": {
    "f": "2026-11-23",
@@ -11388,17 +11436,47 @@
    "s": "f",
    "t": "Strata Cloud Manager"
   },
+  "generic:cyberark:4b0663ecb6c0a969": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Research"
+  },
+  "generic:cyberark:4efe98fc92b5b7ae": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Privacy Statement"
+  },
+  "generic:cyberark:51ae7ccdb765a3ab": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Terms of Use"
+  },
   "generic:cyberark:522be753312af556": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Unit 42 Managed Detection & Response"
   },
+  "generic:cyberark:52771c95350f1aea": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "cortex Automate security operations Empower SecOps with automation-driven detect"
+  },
   "generic:cyberark:53f217c4ec39981f": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Identity and Access Management"
+  },
+  "generic:cyberark:549558ae87df7057": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Manage Your Attack Surface"
   },
   "generic:cyberark:56d5825e4d060a18": {
    "f": "2026-11-23",
@@ -11411,6 +11489,18 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Build Your Security Strategy"
+  },
+  "generic:cyberark:5d8e20f8b1b0d57d": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Create Account"
+  },
+  "generic:cyberark:5e043e10af01c96e": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Blog"
   },
   "generic:cyberark:62de95c0951cfa1a": {
    "f": "2026-11-23",
@@ -11429,6 +11519,12 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Enterprise Data Loss Prevention"
+  },
+  "generic:cyberark:65f3329543a01377": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Read the story"
   },
   "generic:cyberark:67f03a8df72129e9": {
    "f": "2026-11-23",
@@ -11466,6 +11562,12 @@
    "s": "f",
    "t": "Secrets Management"
   },
+  "generic:cyberark:71d40805ae225a53": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Get Proactive Assessments"
+  },
   "generic:cyberark:72f7b58f508daa3e": {
    "f": "2026-11-23",
    "l": "2026-12-01",
@@ -11478,17 +11580,35 @@
    "s": "f",
    "t": "Understand the Adversary"
   },
+  "generic:cyberark:76e7e297a290f184": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Report a Vulnerability"
+  },
   "generic:cyberark:7961bcef14d17066": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Prisma SD-WAN"
   },
+  "generic:cyberark:7c606fc60d4dc865": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Product Certifications"
+  },
   "generic:cyberark:7df76b0135ea3b8c": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Advanced Threat Prevention"
+  },
+  "generic:cyberark:807789c801d8e8f0": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "See all"
   },
   "generic:cyberark:819cdd6369f8e547": {
    "f": "2026-11-23",
@@ -11520,17 +11640,47 @@
    "s": "f",
    "t": "Read the full case study"
   },
+  "generic:cyberark:87c4945ce849bf72": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Terms of Use"
+  },
   "generic:cyberark:8a4f37eb92199dac": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Product Certifications"
   },
+  "generic:cyberark:8dbd79ac68331de0": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Get Incident Response"
+  },
   "generic:cyberark:919a25e3a445f390": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Prepare for Emerging Risks"
+  },
+  "generic:cyberark:92db46bdf09d734c": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Read the story"
+  },
+  "generic:cyberark:997a9d67cb392c7c": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Create an account or login"
+  },
+  "generic:cyberark:9a5476454557303b": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Products A-Z"
   },
   "generic:cyberark:9aa07457e1caa9c2": {
    "f": "2026-11-23",
@@ -11580,6 +11730,12 @@
    "s": "f",
    "t": "About Us"
   },
+  "generic:cyberark:aa707961b72ff15f": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Prisma SASE Secure hybrid workforces Leverage the power of AI/ML to connect and "
+  },
   "generic:cyberark:aa73e7786baf1185": {
    "f": "2026-11-23",
    "l": "2026-12-01",
@@ -11628,11 +11784,23 @@
    "s": "f",
    "t": "Advanced WildFire"
   },
+  "generic:cyberark:ba94db5243636c8b": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "See how we do it"
+  },
   "generic:cyberark:bc766a35cef3ae39": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Terms of Use."
+  },
+  "generic:cyberark:bcef879e905f407e": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Get Started"
   },
   "generic:cyberark:be06fb89a924361d": {
    "f": "2026-11-23",
@@ -11640,17 +11808,41 @@
    "s": "f",
    "t": "Autonomous Digital Experience Management"
   },
+  "generic:cyberark:be5099e1c2c1e303": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Optimize SecOps"
+  },
   "generic:cyberark:c461bb5ca1fcc9f7": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Cyberpedia"
   },
+  "generic:cyberark:c4b68364f92d4396": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "View All Services"
+  },
+  "generic:cyberark:c4df2eeb25b7eca9": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Safeguard Your Enterprise"
+  },
   "generic:cyberark:c586ead839c5a11a": {
    "f": "2026-11-23",
    "l": "2026-12-01",
    "s": "f",
    "t": "Cortex XDR"
+  },
+  "generic:cyberark:c627eb987ce13df7": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Documents"
   },
   "generic:cyberark:c6c61f8d302fad00": {
    "f": "2026-11-23",
@@ -11688,6 +11880,18 @@
    "s": "f",
    "t": "Prisma AIRS"
   },
+  "generic:cyberark:ccd24190768b4659": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Contact Us"
+  },
+  "generic:cyberark:cedca899888d168e": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Communities"
+  },
   "generic:cyberark:cee244276cdef906": {
    "f": "2026-11-23",
    "l": "2026-12-01",
@@ -11717,6 +11921,48 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "See why"
+  },
+  "generic:cyberark:d8e47897eefc3e52": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Secure users"
+  },
+  "generic:cyberark:de02bcb691031f29": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Read the story"
+  },
+  "generic:cyberark:de4fd02c39233efa": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Cyberpedia"
+  },
+  "generic:cyberark:df89f5d86e043fd7": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Resources"
+  },
+  "generic:cyberark:e183f1c43fef4b70": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Privacy Statement"
+  },
+  "generic:cyberark:e2d67b1df1df34b7": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Newsroom"
+  },
+  "generic:cyberark:e3132e5ba9637b43": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Demos Test drive our best-in-breed products Visit the demo center to see our com"
   },
   "generic:cyberark:e414c48593c95bfe": {
    "f": "2026-11-23",
@@ -11748,6 +11994,12 @@
    "s": "f",
    "t": "Secure Access Service Edge"
   },
+  "generic:cyberark:ed1169ce4ce017f9": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "strata Stop zero-day threats in zero time Stop evasive threats in real time with"
+  },
   "generic:cyberark:efcfb9882b221af7": {
    "f": "2026-11-23",
    "l": "2026-12-01",
@@ -11759,6 +12011,12 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Panorama"
+  },
+  "generic:cyberark:efe25e3d8f17ca08": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Secure Applications"
   },
   "generic:cyberark:f0a8e3cca34d4890": {
    "f": "2026-11-23",
@@ -11795,6 +12053,12 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Threat Intel and Incident Response Services"
+  },
+  "generic:cyberark:faea4ec8be222baa": {
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "s": "f",
+   "t": "Sitemap"
   },
   "generic:cyberark:faeb89c801dc1a76": {
    "f": "2026-11-23",
