@@ -15942,6 +15942,12 @@
    "s": "f",
    "t": "Enterprise SDR, West"
   },
+  "greenhouse:cato-networks:5048733101": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Software Engineer - DSPM"
+  },
   "greenhouse:cato-networks:5049002101": {
    "f": "2026-12-01",
    "l": "2026-12-02",
@@ -20060,7 +20066,7 @@
   },
   "lever:mobileye:b1abd9a9-39f4-466b-b14b-f16013202861": {
    "f": "2026-11-23",
-   "l": "2026-11-25",
+   "l": "2026-12-02",
    "s": "f",
    "t": "AI Implementer"
   },
@@ -20330,7 +20336,7 @@
   },
   "lever:mobileye:e190d4bb-4ef0-4aaa-ab44-b55858a29d14": {
    "f": "2026-11-23",
-   "l": "2026-11-25",
+   "l": "2026-12-02",
    "s": "f",
    "t": "AI Implementer"
   },
