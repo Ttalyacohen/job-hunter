@@ -24120,6 +24120,18 @@
    "s": "f",
    "t": "Senior Business Intelligence Analyst"
   },
+  "workday:nvidia:JR2024516": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Product Quality Manager"
+  },
+  "workday:nvidia:JR2024517": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Product Quality Manager"
+  },
   "workday:nvidia:JR2024604": {
    "f": "2026-11-23",
    "l": "2026-12-02",
@@ -24155,6 +24167,12 @@
    "l": "2026-12-02",
    "s": "f",
    "t": "Senior Chip Architect, Next Gen Networking"
+  },
+  "workday:nvidia:JR2024867": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Product Quality and Reliability Engineer"
   },
   "workday:nvidia:JR2024932": {
    "f": "2026-11-23",
@@ -24449,6 +24467,12 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Senior Chip Design Verification Engineer"
+  },
+  "workday:nvidia:JR2027177": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Mechanical Engineer, Manufacturing Development"
   },
   "workday:nvidia:JR2027191": {
    "f": "2026-11-23",
@@ -24936,6 +24960,18 @@
    "s": "f",
    "t": "Senior ASIC Low-Power Integration and AI Engineer"
   },
+  "workday:nvidia:JR2029717": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Hardware Network Engineer"
+  },
+  "workday:nvidia:JR2029719": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Hardware Network Engineer"
+  },
   "workday:nvidia:JR2029722": {
    "f": "2026-11-23",
    "l": "2026-12-01",
@@ -25104,6 +25140,12 @@
    "s": "f",
    "t": "Senior Software Engineer, Network System Validation"
   },
+  "workday:nvidia:JR2030087": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior NPI to Mass Production Engineer"
+  },
   "workday:nvidia:JR2030089": {
    "f": "2026-11-23",
    "l": "2026-12-02",
@@ -25170,6 +25212,12 @@
    "s": "f",
    "t": "Senior Program Manager, Networking Clusters"
   },
+  "workday:nvidia:JR2030551": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Engineer, Technical Project Lead"
+  },
   "workday:nvidia:JR2030555": {
    "f": "2026-11-25",
    "l": "2026-12-02",
@@ -25194,11 +25242,29 @@
    "s": "f",
    "t": "Senior Product Designer"
   },
+  "workday:nvidia:JR2030724": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "r",
+   "t": "Software Engineer, Networking"
+  },
   "workday:nvidia:JR2030733": {
    "f": "2026-11-30",
    "l": "2026-12-02",
    "s": "f",
    "t": "Chip Design Verification Engineer"
+  },
+  "workday:nvidia:JR2030740": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Software Developer - Networking"
+  },
+  "workday:nvidia:JR2030741": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior QA Automation Engineer, Network Simulation Platform"
   },
   "workday:philips:562932": {
    "f": "2026-11-23",
