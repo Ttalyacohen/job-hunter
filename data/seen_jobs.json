@@ -7044,6 +7044,12 @@
    "s": "f",
    "t": "Data Scientist, Prime Video Sports"
   },
+  "amazon:amazon:10618711": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "r",
+   "t": "Embedded Software Engineer, SRD Annapurna Labs"
+  },
   "amazon:amazon:3038930": {
    "f": "2026-11-23",
    "l": "2026-12-02",
@@ -21287,6 +21293,12 @@
    "l": "2026-11-30",
    "s": "f",
    "t": "Material Quotation Analyst"
+  },
+  "workday:flex:WD235681": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Material Planning Analyst"
   },
   "workday:ge-healthcare:R4042375": {
    "f": "2026-11-23",
