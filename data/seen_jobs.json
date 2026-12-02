@@ -12546,6 +12546,12 @@
    "s": "f",
    "t": "Sales Manager, Customer Growth – Mid-Market Permanent | United Kingdom"
   },
+  "generic:hibob:67a56c319131fd06": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Associate Sales Engineer(SMB) Permanent | United States"
+  },
   "generic:hibob:6b4483fb534005e2": {
    "f": "2026-11-23",
    "l": "2026-12-02",
@@ -25181,6 +25187,12 @@
    "l": "2026-12-02",
    "s": "r",
    "t": "Software Engineer, NIC firmware"
+  },
+  "workday:nvidia:JR2030722": {
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "s": "f",
+   "t": "Senior Product Designer"
   },
   "workday:nvidia:JR2030733": {
    "f": "2026-11-30",
