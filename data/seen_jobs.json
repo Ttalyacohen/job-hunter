@@ -21290,7 +21290,7 @@
   },
   "workday:cadence:R54184": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Application Engineer - Custom IC"
   },
@@ -22796,7 +22796,7 @@
   },
   "workday:nvidia:JR2000465": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior AI Networking System Architect"
   },
@@ -22856,7 +22856,7 @@
   },
   "workday:nvidia:JR2005598": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Silicon Security Architect"
   },
@@ -22868,13 +22868,13 @@
   },
   "workday:nvidia:JR2005814": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Software Technical Program Manager"
   },
   "workday:nvidia:JR2006888": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Network RDMA Algorithms Architect"
   },
@@ -22916,7 +22916,7 @@
   },
   "workday:nvidia:JR2008755": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior PCB Design Layout Engineer"
   },
@@ -22946,7 +22946,7 @@
   },
   "workday:nvidia:JR2010818": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "r",
    "t": "Software Security Researcher"
   },
@@ -23012,7 +23012,7 @@
   },
   "workday:nvidia:JR2012348": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Chip Design Verification Engineer"
   },
@@ -23036,7 +23036,7 @@
   },
   "workday:nvidia:JR2012823": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Physical Design Engineer"
   },
@@ -23240,7 +23240,7 @@
   },
   "workday:nvidia:JR2015554": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Hardware Validation Engineer"
   },
@@ -23330,7 +23330,7 @@
   },
   "workday:nvidia:JR2016996": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Chip Design Verification Engineer"
   },
@@ -23348,7 +23348,7 @@
   },
   "workday:nvidia:JR2017219": {
    "f": "2026-11-24",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Software Verification Engineer"
   },
@@ -23366,7 +23366,7 @@
   },
   "workday:nvidia:JR2017969": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Silicon Security Architect"
   },
@@ -23390,7 +23390,7 @@
   },
   "workday:nvidia:JR2018013": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Network Modeling Architect - Networking"
   },
@@ -23420,7 +23420,7 @@
   },
   "workday:nvidia:JR2018353": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Security Architect"
   },
@@ -23486,7 +23486,7 @@
   },
   "workday:nvidia:JR2018931": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Release Manager"
   },
@@ -23498,7 +23498,7 @@
   },
   "workday:nvidia:JR2018966": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior AI Performance Network Architect"
   },
@@ -23612,7 +23612,7 @@
   },
   "workday:nvidia:JR2020037": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Modeling Architect"
   },
@@ -23792,13 +23792,13 @@
   },
   "workday:nvidia:JR2021493": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior High-Performance System Architect"
   },
   "workday:nvidia:JR2021495": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior AI Network Simulation Software Engineer"
   },
@@ -23846,7 +23846,7 @@
   },
   "workday:nvidia:JR2021941": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Security Architect"
   },
@@ -24008,7 +24008,7 @@
   },
   "workday:nvidia:JR2022961": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Network Architect, Advanced Packaging"
   },
@@ -24122,7 +24122,7 @@
   },
   "workday:nvidia:JR2023537": {
    "f": "2026-11-26",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Product Management and Configuration Engineer"
   },
@@ -24152,7 +24152,7 @@
   },
   "workday:nvidia:JR2023707": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Physical Design Power Optimization and Modeling Engineer"
   },
@@ -24164,7 +24164,7 @@
   },
   "workday:nvidia:JR2024251": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Site Reliability Engineer"
   },
@@ -24188,7 +24188,7 @@
   },
   "workday:nvidia:JR2024413": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Software Verification Engineer"
   },
@@ -24200,7 +24200,7 @@
   },
   "workday:nvidia:JR2024502": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Business Intelligence Analyst"
   },
@@ -24224,7 +24224,7 @@
   },
   "workday:nvidia:JR2024608": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Software Engineer - Embedded CPU SDK"
   },
@@ -24302,7 +24302,7 @@
   },
   "workday:nvidia:JR2025267": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "PCB Design Layout Engineer"
   },
@@ -24314,7 +24314,7 @@
   },
   "workday:nvidia:JR2025271": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior AI Systems Engineer"
   },
@@ -24332,7 +24332,7 @@
   },
   "workday:nvidia:JR2025302": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Strategic Sourcing Manager – Real Estate and Data Center Construction"
   },
@@ -24386,7 +24386,7 @@
   },
   "workday:nvidia:JR2025715": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "HPC Operations Engineer"
   },
@@ -24476,7 +24476,7 @@
   },
   "workday:nvidia:JR2026084": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "r",
    "t": "Software Engineer - Python, C++, Video Algorithms"
   },
@@ -24548,7 +24548,7 @@
   },
   "workday:nvidia:JR2027111": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Chip Design Verification Engineer"
   },
@@ -24566,13 +24566,13 @@
   },
   "workday:nvidia:JR2027241": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior RDMA Research Architect"
   },
   "workday:nvidia:JR2027271": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Hardware Validation Engineer"
   },
@@ -24728,7 +24728,7 @@
   },
   "workday:nvidia:JR2028105": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Physical Verification Engineer"
   },
@@ -24740,7 +24740,7 @@
   },
   "workday:nvidia:JR2028142": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Manager, Firmware Engineering"
   },
@@ -24842,7 +24842,7 @@
   },
   "workday:nvidia:JR2028777": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Firmware Engineer"
   },
@@ -24884,7 +24884,7 @@
   },
   "workday:nvidia:JR2028818": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior DevOps Platform Engineer"
   },
@@ -24974,7 +24974,7 @@
   },
   "workday:nvidia:JR2029278": {
    "f": "2026-11-24",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "r",
    "t": "Software Engineer, Storage"
   },
@@ -25028,7 +25028,7 @@
   },
   "workday:nvidia:JR2029504": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Chip Design HW Emulation Engineer"
   },
@@ -25058,7 +25058,7 @@
   },
   "workday:nvidia:JR2029722": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Mechanical Hardware Design Engineer, IC Product"
   },
@@ -25100,7 +25100,7 @@
   },
   "workday:nvidia:JR2029765": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "DFT Insertion Engineer"
   },
@@ -25178,7 +25178,7 @@
   },
   "workday:nvidia:JR2029939": {
    "f": "2026-11-24",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Networking SW QA Engineer"
   },
@@ -25214,7 +25214,7 @@
   },
   "workday:nvidia:JR2029989": {
    "f": "2026-11-23",
-   "l": "2026-12-01",
+   "l": "2026-12-02",
    "s": "f",
    "t": "Senior Firmware PHY Developer"
   },
