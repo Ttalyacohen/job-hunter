@@ -11178,6 +11178,12 @@
    "s": "f",
    "t": "PD STA engineer"
   },
+  "generic:apple:85b418ae7cad1c8e": {
+   "f": "2026-12-03",
+   "l": "2026-12-03",
+   "s": "f",
+   "t": "Senior Lab Technician"
+  },
   "generic:apple:8733a42c04a2c3fc": {
    "f": "2026-11-23",
    "l": "2026-12-03",
@@ -21780,6 +21786,12 @@
    "s": "f",
    "t": "Module Engineering Technician for Intel Kiryat Gat"
   },
+  "workday:intel:JR0287282": {
+   "f": "2026-12-03",
+   "l": "2026-12-03",
+   "s": "f",
+   "t": "Construction Project Manager"
+  },
   "workday:intel:JR0287310": {
    "f": "2026-11-23",
    "l": "2026-12-03",
@@ -22571,6 +22583,12 @@
    "l": "2026-12-03",
    "s": "f",
    "t": "Customer Support Engineer"
+  },
+  "workday:kla:2644278": {
+   "f": "2026-12-03",
+   "l": "2026-12-03",
+   "s": "f",
+   "t": "Talent Acquisition Partner"
   },
   "workday:marvell:2603477": {
    "f": "2026-11-23",
