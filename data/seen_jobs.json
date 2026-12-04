@@ -11160,6 +11160,12 @@
    "s": "f",
    "t": "Agentic AI Technical Lead – Chip Design"
   },
+  "generic:apple:5bc2b6d7c3269197": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Firmware Bluetooth Engineer"
+  },
   "generic:apple:6516f98dccbd3017": {
    "f": "2026-11-23",
    "l": "2026-12-04",
@@ -11388,6 +11394,12 @@
    "s": "f",
    "t": "Secure Remote Workforce"
   },
+  "generic:cyberark:1578ae4dc52ec6f3": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Management Team"
+  },
   "generic:cyberark:1605610729a0bdf1": {
    "f": "2026-11-23",
    "l": "2026-12-04",
@@ -11502,6 +11514,12 @@
    "s": "f",
    "t": "Meet Compliance"
   },
+  "generic:cyberark:4612f69303d0663f": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Legal resources"
+  },
   "generic:cyberark:4648780703057ed1": {
    "f": "2026-11-23",
    "l": "2026-12-04",
@@ -11525,6 +11543,12 @@
    "l": "2026-12-04",
    "s": "f",
    "t": "Strata Cloud Manager"
+  },
+  "generic:cyberark:49b69bf0196f427b": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Prisma Browser Small Business"
   },
   "generic:cyberark:4b0663ecb6c0a969": {
    "f": "2026-12-01",
@@ -11562,6 +11586,12 @@
    "s": "f",
    "t": "Identity and Access Management"
   },
+  "generic:cyberark:543e2f8fe9d81aac": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Brand Resource Center"
+  },
   "generic:cyberark:549558ae87df7057": {
    "f": "2026-12-01",
    "l": "2026-12-01",
@@ -11591,6 +11621,12 @@
    "l": "2026-12-01",
    "s": "f",
    "t": "Blog"
+  },
+  "generic:cyberark:614783c6e87f6fe7": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Test drive"
   },
   "generic:cyberark:62de95c0951cfa1a": {
    "f": "2026-11-23",
@@ -11651,6 +11687,12 @@
    "l": "2026-12-04",
    "s": "f",
    "t": "Secrets Management"
+  },
+  "generic:cyberark:7131356194e87a8a": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "On-demand videos"
   },
   "generic:cyberark:71d40805ae225a53": {
    "f": "2026-12-01",
@@ -11760,6 +11802,12 @@
    "s": "f",
    "t": "Read the story"
   },
+  "generic:cyberark:94ad52eef2bb4025": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Request demo"
+  },
   "generic:cyberark:997a9d67cb392c7c": {
    "f": "2026-12-01",
    "l": "2026-12-01",
@@ -11790,6 +11838,12 @@
    "s": "f",
    "t": "Unified Secrets Governance"
   },
+  "generic:cyberark:9cda133d1a513fc0": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Incident Response"
+  },
   "generic:cyberark:a1287571300762b8": {
    "f": "2026-11-23",
    "l": "2026-12-04",
@@ -11813,6 +11867,12 @@
    "l": "2026-12-04",
    "s": "f",
    "t": "Secure AI by Design"
+  },
+  "generic:cyberark:a99be3ace89e9949": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Under attack?"
   },
   "generic:cyberark:aa2dab4eac5d31f6": {
    "f": "2026-11-23",
@@ -11988,6 +12048,12 @@
    "s": "f",
    "t": "Get the Report"
   },
+  "generic:cyberark:cff5527ae9298b11": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Request executive briefing"
+  },
   "generic:cyberark:d1467aa2c2a7dc86": {
    "f": "2026-11-23",
    "l": "2026-12-04",
@@ -12090,6 +12156,12 @@
    "s": "f",
    "t": "strata Stop zero-day threats in zero time Stop evasive threats in real time with"
   },
+  "generic:cyberark:edcee39c636f66b7": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Account Log-in"
+  },
   "generic:cyberark:efcfb9882b221af7": {
    "f": "2026-11-23",
    "l": "2026-12-04",
@@ -12137,6 +12209,12 @@
    "l": "2026-12-04",
    "s": "f",
    "t": "Contact Us"
+  },
+  "generic:cyberark:f561725ba48721ac": {
+   "f": "2026-12-04",
+   "l": "2026-12-04",
+   "s": "f",
+   "t": "Webinars"
   },
   "generic:cyberark:fac45bfd4faf65fe": {
    "f": "2026-11-23",
