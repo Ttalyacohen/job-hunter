@@ -13170,6 +13170,12 @@
    "s": "f",
    "t": "Explore our Locations"
   },
+  "generic:imagry:1f6ab93bce4b8f95": {
+   "f": "2026-12-06",
+   "l": "2026-12-06",
+   "s": "f",
+   "t": "Hardware Practical Engineer Delivery · Full-time · Intermediate"
+  },
   "generic:imagry:2ddb02ef14cc29a3": {
    "f": "2026-11-23",
    "l": "2026-12-06",
@@ -23042,13 +23048,13 @@
   },
   "workday:marvell:2604487": {
    "f": "2026-11-25",
-   "l": "2026-12-05",
+   "l": "2026-12-06",
    "s": "f",
    "t": "Design Verification - Intern"
   },
   "workday:marvell:2604495": {
    "f": "2026-11-23",
-   "l": "2026-12-05",
+   "l": "2026-12-06",
    "s": "f",
    "t": "System Chip Validation Intern"
   },
@@ -23096,7 +23102,7 @@
   },
   "workday:marvell:2605309": {
    "f": "2026-11-23",
-   "l": "2026-12-05",
+   "l": "2026-12-06",
    "s": "f",
    "t": "Associate Project Analyst Professional- student position"
   },
