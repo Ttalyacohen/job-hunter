@@ -25968,6 +25968,12 @@
    "s": "f",
    "t": "Principal Software Architect"
   },
+  "workday:nvidia:JR2031257": {
+   "f": "2026-12-06",
+   "l": "2026-12-06",
+   "s": "f",
+   "t": "SONiC Software Engineer - Python"
+  },
   "workday:philips:562932": {
    "f": "2026-11-23",
    "l": "2026-12-06",
@@ -26135,6 +26141,12 @@
    "l": "2026-12-06",
    "s": "f",
    "t": "Account Executive"
+  },
+  "workday:salesforce:JR370117": {
+   "f": "2026-12-06",
+   "l": "2026-12-06",
+   "s": "f",
+   "t": "Senior Software Engineer - Enterprise Knowledge"
   }
  },
  "version": 1
