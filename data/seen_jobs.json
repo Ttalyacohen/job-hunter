@@ -7040,7 +7040,7 @@
   },
   "amazon:amazon:10617052": {
    "f": "2026-11-30",
-   "l": "2026-12-01",
+   "l": "2026-12-07",
    "s": "f",
    "t": "Data Scientist, Prime Video Sports"
   },
@@ -16319,6 +16319,12 @@
    "l": "2026-12-07",
    "s": "f",
    "t": "Data Scientist"
+  },
+  "greenhouse:cato-networks:5059625101": {
+   "f": "2026-12-07",
+   "l": "2026-12-07",
+   "s": "f",
+   "t": "Senior Software Engineer- Applicative Infra team"
   },
   "greenhouse:fireblocks:4352196006": {
    "f": "2026-11-23",
