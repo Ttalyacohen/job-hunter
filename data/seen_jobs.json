@@ -18500,7 +18500,7 @@
   },
   "greenhouse:riskified:8785367002": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-07",
    "s": "r",
    "t": "Full-Stack Engineer"
   },
@@ -23426,7 +23426,7 @@
   },
   "workday:nvidia:JR2004997": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-07",
    "s": "f",
    "t": "Senior Software Developer"
   },
@@ -25386,6 +25386,12 @@
    "s": "f",
    "t": "Opto-Mechanical Engineer"
   },
+  "workday:nvidia:JR2028303": {
+   "f": "2026-12-07",
+   "l": "2026-12-07",
+   "s": "f",
+   "t": "RTL Design Engineer, DFT"
+  },
   "workday:nvidia:JR2028304": {
    "f": "2026-11-23",
    "l": "2026-12-07",
@@ -25520,7 +25526,7 @@
   },
   "workday:nvidia:JR2028975": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-07",
    "s": "f",
    "t": "Senior Materials Engineer"
   },
@@ -25811,6 +25817,12 @@
    "l": "2026-12-07",
    "s": "f",
    "t": "Senior AI and LLM Solutions Software Engineer"
+  },
+  "workday:nvidia:JR2029934": {
+   "f": "2026-12-07",
+   "l": "2026-12-07",
+   "s": "f",
+   "t": "Chip Design Verification Engineer"
   },
   "workday:nvidia:JR2029939": {
    "f": "2026-11-24",
