@@ -10626,9 +10626,15 @@
    "s": "f",
    "t": "Senior Security Engineer"
   },
+  "eightfold:microsoft:1970393557024893": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Senior Logic Design Engineer - Microsoft Azure"
+  },
   "eightfold:microsoft:1970393557038901": {
    "f": "2026-11-23",
-   "l": "2026-11-30",
+   "l": "2026-12-08",
    "s": "f",
    "t": "Hardware Verification Engineer - Microsoft Azure"
   },
@@ -22313,6 +22319,12 @@
    "l": "2026-12-08",
    "s": "f",
    "t": "Project Manager"
+  },
+  "workday:ge-healthcare:R4050743": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Clinical AI Product Lead, Molecular Imaging"
   },
   "workday:intel:JR0281401": {
    "f": "2026-11-23",
