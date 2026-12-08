@@ -13260,6 +13260,12 @@
    "s": "f",
    "t": "Sr. C++ Developer R&D · Full-time · Senior"
   },
+  "generic:imagry:815746a206e94e59": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Motion Planning Team Leader R&D · Full-time · Senior"
+  },
   "generic:imagry:a99a35a74d620bcf": {
    "f": "2026-11-23",
    "l": "2026-12-08",
@@ -26501,6 +26507,12 @@
    "l": "2026-12-08",
    "s": "f",
    "t": "Senior Software Engineer - Enterprise Knowledge"
+  },
+  "workday:salesforce:JR370610": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Software Engineering Architect"
   }
  },
  "version": 1
