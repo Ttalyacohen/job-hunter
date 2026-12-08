@@ -25380,6 +25380,12 @@
    "s": "f",
    "t": "Hardware Validation Engineer"
   },
+  "workday:nvidia:JR2027289": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Infrastructure and Lab Engineer, DevOps"
+  },
   "workday:nvidia:JR2027291": {
    "f": "2026-11-23",
    "l": "2026-12-08",
@@ -26046,6 +26052,12 @@
    "s": "f",
    "t": "Physical Design Power Optimization Engineer"
   },
+  "workday:nvidia:JR2029970": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Senior Process Engineer"
+  },
   "workday:nvidia:JR2029973": {
    "f": "2026-11-23",
    "l": "2026-12-08",
@@ -26238,11 +26250,23 @@
    "s": "f",
    "t": "Director, Agent Security Engineering"
   },
+  "workday:nvidia:JR2030952": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Senior DevOps Engineer"
+  },
   "workday:nvidia:JR2031257": {
    "f": "2026-12-06",
    "l": "2026-12-06",
    "s": "f",
    "t": "SONiC Software Engineer - Python"
+  },
+  "workday:nvidia:JR2031266": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Software Engineer, DOCA Verification"
   },
   "workday:philips:562932": {
    "f": "2026-11-23",
