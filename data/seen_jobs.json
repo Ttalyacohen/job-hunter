@@ -21060,6 +21060,12 @@
    "s": "f",
    "t": "Senior Network System Architect"
   },
+  "lever:mobileye:e5df7d3b-9f4f-410d-a399-4afe1855b5ef": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "r",
+   "t": "Experienced C++ Software Developer"
+  },
   "lever:mobileye:e7491f35-59de-42a1-91fb-c12a80da2ab1": {
    "f": "2026-11-23",
    "l": "2026-12-08",
@@ -21197,6 +21203,12 @@
    "l": "2026-12-08",
    "s": "f",
    "t": "MCU Testing Engineer (m/w/d)"
+  },
+  "lever:mobileye:fec448b2-aa0a-47c3-ab5d-69f039d5839c": {
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "s": "f",
+   "t": "Experienced Software Integrator"
   },
   "lever:mobileye:ffd7b3b0-bde6-447f-89cd-1c7f9abf17e5": {
    "f": "2026-11-23",
@@ -21758,7 +21770,7 @@
   },
   "workday:applied-materials:R2633147": {
    "f": "2026-11-25",
-   "l": "2026-12-06",
+   "l": "2026-12-08",
    "s": "f",
    "t": "Junior Systems Engineer"
   },
