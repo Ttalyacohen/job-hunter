@@ -22086,6 +22086,12 @@
    "s": "f",
    "t": "Senior Buyer"
   },
+  "workday:applied-materials:R2634567": {
+   "f": "2026-12-10",
+   "l": "2026-12-10",
+   "s": "f",
+   "t": "Supplier quality engineer"
+  },
   "workday:applied-materials:R2634768": {
    "f": "2026-12-06",
    "l": "2026-12-10",
@@ -22412,7 +22418,7 @@
   },
   "workday:ge-healthcare:R4042375": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior AI Engineer"
   },
@@ -22430,13 +22436,13 @@
   },
   "workday:ge-healthcare:R4044655": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Clinical Applications Specialist – MICT (One-Year Contract, Option to Extend)"
   },
   "workday:ge-healthcare:R4045017": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior System Engineer"
   },
@@ -22454,7 +22460,7 @@
   },
   "workday:ge-healthcare:R4045716": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior Software Engineer - JAVA"
   },
@@ -22466,25 +22472,25 @@
   },
   "workday:ge-healthcare:R4045928": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "n",
    "t": "Algorithm Software Engineer"
   },
   "workday:ge-healthcare:R4046192": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Clinical Applications Engineer"
   },
   "workday:ge-healthcare:R4046352": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Clinical AI Lead"
   },
   "workday:ge-healthcare:R4046361": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Data & AI Platform Team Leader"
   },
@@ -22496,7 +22502,7 @@
   },
   "workday:ge-healthcare:R4046372": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Clinical AI Annotator- Part time"
   },
@@ -22514,7 +22520,7 @@
   },
   "workday:ge-healthcare:R4047165": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Program Manager"
   },
@@ -22550,13 +22556,13 @@
   },
   "workday:ge-healthcare:R4048432": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "V&V Intern"
   },
   "workday:ge-healthcare:R4048478": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Production Associate"
   },
@@ -22580,7 +22586,7 @@
   },
   "workday:ge-healthcare:R4049377": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Mechanical Engineer"
   },
@@ -22598,7 +22604,7 @@
   },
   "workday:ge-healthcare:R4049718": {
    "f": "2026-11-23",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Warehouse Associate"
   },
@@ -22622,7 +22628,7 @@
   },
   "workday:ge-healthcare:R4050004": {
    "f": "2026-11-24",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Sr Staff AI Platform Architect"
   },
@@ -22640,7 +22646,7 @@
   },
   "workday:ge-healthcare:R4050176": {
    "f": "2026-11-26",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Payroll Specialist Israel"
   },
@@ -23618,43 +23624,43 @@
   },
   "workday:medtronic:R66899": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Manufacturing Supervisor"
   },
   "workday:medtronic:R72822": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Quality Program Engineer"
   },
   "workday:medtronic:R74585": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior Digital Product Manager – SW Platform"
   },
   "workday:medtronic:R75596": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Software Verification Engineer"
   },
   "workday:medtronic:R75716": {
    "f": "2026-11-23",
-   "l": "2026-12-08",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Software QA Automation Engineer"
   },
   "workday:medtronic:R75722": {
    "f": "2026-11-23",
-   "l": "2026-12-08",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Software QA Automation Engineer"
   },
   "workday:medtronic:R76369": {
    "f": "2026-11-23",
-   "l": "2026-12-08",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Windows DevOps Engineer"
   },
@@ -23678,13 +23684,13 @@
   },
   "workday:medtronic:R77855": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior Systems Engineer"
   },
   "workday:medtronic:R77926": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior Analog and RF Engineer"
   },
@@ -23702,7 +23708,7 @@
   },
   "workday:medtronic:R78369": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Junior Engineering Technician - temporary position (1-year contract)"
   },
@@ -23720,7 +23726,7 @@
   },
   "workday:medtronic:R79321": {
    "f": "2026-11-23",
-   "l": "2026-12-06",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Manufacturing Quality Engineer - temporary position (1-year contract)"
   },
@@ -23738,19 +23744,19 @@
   },
   "workday:medtronic:R80633": {
    "f": "2026-11-23",
-   "l": "2026-12-08",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior Software Engineer"
   },
   "workday:medtronic:R81013": {
    "f": "2026-11-23",
-   "l": "2026-12-08",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Senior Computer Vision & AI Algorithm Engineer"
   },
   "workday:medtronic:R81317": {
    "f": "2026-11-23",
-   "l": "2026-12-08",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Principal Product Security Engineer"
   },
@@ -23780,7 +23786,7 @@
   },
   "workday:medtronic:R83035": {
    "f": "2026-12-01",
-   "l": "2026-12-09",
+   "l": "2026-12-10",
    "s": "f",
    "t": "Assembler"
   },
