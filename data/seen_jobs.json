@@ -19392,6 +19392,12 @@
    "s": "f",
    "t": "Sales Engineer"
   },
+  "greenhouse:riskified:8966739002": {
+   "f": "2026-12-13",
+   "l": "2026-12-13",
+   "s": "f",
+   "t": "Senior Software Engineer"
+  },
   "greenhouse:riskified:8966741002": {
    "f": "2026-12-06",
    "l": "2026-12-13",
@@ -27080,7 +27086,7 @@
   },
   "workday:salesforce:JR363149": {
    "f": "2026-11-23",
-   "l": "2026-12-12",
+   "l": "2026-12-13",
    "s": "f",
    "t": "Offensive Security- Red Team"
   },
