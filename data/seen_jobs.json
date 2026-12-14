@@ -20816,7 +20816,7 @@
   },
   "lever:mobileye:3e606a90-02b2-4449-959d-e9a12ce7cd53": {
    "f": "2026-11-23",
-   "l": "2026-11-24",
+   "l": "2026-12-14",
    "s": "f",
    "t": "Senior Backend Python Developer"
   },
@@ -21269,6 +21269,12 @@
    "l": "2026-12-14",
    "s": "f",
    "t": "Solution Architect for Embedded Autonomous Vehicle System"
+  },
+  "lever:mobileye:9b31145e-cb92-4a5d-90e5-a31b40ea20bf": {
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "s": "r",
+   "t": "Deep Learning Algorithm Developer - Ground Truth"
   },
   "lever:mobileye:9d4bd6c6-0545-46d9-ae8e-9cac047c5063": {
    "f": "2026-11-23",
