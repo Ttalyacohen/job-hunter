@@ -7062,6 +7062,12 @@
    "s": "f",
    "t": "AWS Technical Instructor, Training and Certification"
   },
+  "amazon:amazon:10619885": {
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "s": "f",
+   "t": "System Hardware Lead Engineer, Nitro Team, Annapurna Labs"
+  },
   "amazon:amazon:10619929": {
    "f": "2026-12-03",
    "l": "2026-12-14",
@@ -27383,6 +27389,12 @@
    "l": "2026-12-14",
    "s": "f",
    "t": "Software Engineering Architect"
+  },
+  "workday:salesforce:JR371605": {
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "s": "f",
+   "t": "Lead Software Engineer, Agentforce Observability"
   }
  },
  "version": 1
