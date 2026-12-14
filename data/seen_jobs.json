@@ -7116,6 +7116,12 @@
    "s": "f",
    "t": "ASIC Engineer, feature development"
   },
+  "amazon:amazon:10627778": {
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "s": "f",
+   "t": "Digital Native account Manager, Enterprise global, Enterprise Global"
+  },
   "amazon:amazon:3038930": {
    "f": "2026-11-23",
    "l": "2026-12-14",
@@ -21302,7 +21308,7 @@
   },
   "lever:mobileye:a26d63ee-55ae-4e81-b7c7-a600e723e8d2": {
    "f": "2026-11-29",
-   "l": "2026-12-07",
+   "l": "2026-12-14",
    "s": "f",
    "t": "Experienced Python Infrastructure Developer - Farm Infrastructure"
   },
@@ -21311,6 +21317,12 @@
    "l": "2026-12-02",
    "s": "f",
    "t": "Senior C++ Developer – Neural Network Integration & Production 3D Sensing System"
+  },
+  "lever:mobileye:a41a5d95-0bfa-4e5d-a6b8-5345016439bc": {
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "s": "r",
+   "t": "Embedded Real-Time Software Engineer"
   },
   "lever:mobileye:a5f9e2a7-0642-4bfd-8d00-25730788a521": {
    "f": "2026-12-02",
