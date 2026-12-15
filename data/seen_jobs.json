@@ -19260,6 +19260,12 @@
    "s": "f",
    "t": "Sales Development Representative"
   },
+  "greenhouse:payoneer:8487083": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "B2B BDM"
+  },
   "greenhouse:riskified:8443767002": {
    "f": "2026-11-23",
    "l": "2026-12-15",
@@ -22667,6 +22673,12 @@
    "l": "2026-12-15",
    "s": "f",
    "t": "Computing Engineer"
+  },
+  "workday:applied-materials:R2633928": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "New Product Manufacturing Engineer (NPME)"
   },
   "workday:applied-materials:R2634003": {
    "f": "2026-11-30",
