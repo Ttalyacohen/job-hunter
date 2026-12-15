@@ -12840,6 +12840,12 @@
    "s": "f",
    "t": "Senior Account Executive – UK Permanent | United Kingdom"
   },
+  "generic:hibob:14dd23e7eae9e4b1": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "Customer Experience Specialist – Payroll (Managed Services) Permanent | United K"
+  },
   "generic:hibob:1627b7b52f6d9b98": {
    "f": "2026-11-23",
    "l": "2026-12-15",
@@ -13224,11 +13230,23 @@
    "s": "f",
    "t": "Senior Backend Engineer – Canada – EST Permanent | Canada"
   },
+  "generic:hibob:9521956d832b30d3": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "Solution Architect – Customer Success Permanent | United Kingdom"
+  },
   "generic:hibob:9662e1c88748b245": {
    "f": "2026-12-08",
    "l": "2026-12-15",
    "s": "f",
    "t": "Implementation Manager – Enterprise Permanent | United Kingdom"
+  },
+  "generic:hibob:983010d20ff3057e": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "Sales Development Representative (DACH) Permanent | Germany"
   },
   "generic:hibob:9b1b48ea243a0276": {
    "f": "2026-11-23",
@@ -13241,6 +13259,12 @@
    "l": "2026-12-15",
    "s": "f",
    "t": "Sales Development Representative (Inbound) Permanent | United Kingdom"
+  },
+  "generic:hibob:9c9a350865d2b5f5": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "Account Manager – German Speaking Permanent | Germany"
   },
   "generic:hibob:9cab5e7e01b5035c": {
    "f": "2026-11-23",
@@ -13373,6 +13397,12 @@
    "l": "2026-12-15",
    "s": "f",
    "t": "Account Manager – German Speaking Permanent | Netherlands"
+  },
+  "generic:hibob:c4620c7466073177": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "Managed Services Payroll Specialist Permanent | United Kingdom"
   },
   "generic:hibob:c53667d1c93d7300": {
    "f": "2026-11-23",
@@ -14429,6 +14459,12 @@
    "l": "2026-12-14",
    "s": "f",
    "t": "Senior Product Marketing Manager"
+  },
+  "greenhouse:appsflyer:8976741002": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "Account Executive"
   },
   "greenhouse:appsflyer:8984625002": {
    "f": "2026-12-14",
@@ -15809,6 +15845,12 @@
    "l": "2026-12-15",
    "s": "f",
    "t": "ASIC Design Chip Lead"
+  },
+  "greenhouse:astera-labs:4764821005": {
+   "f": "2026-12-15",
+   "l": "2026-12-15",
+   "s": "f",
+   "t": "Principal Ecosystem Partner Manager"
   },
   "greenhouse:augury:7809130002": {
    "f": "2026-11-23",
