@@ -23562,6 +23562,12 @@
    "s": "f",
    "t": "Payroll Specialist Israel"
   },
+  "workday:ge-healthcare:R4050389": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "r",
+   "t": "AI Algorithm Developer"
+  },
   "workday:ge-healthcare:R4050392": {
    "f": "2026-12-08",
    "l": "2026-12-16",
@@ -23580,6 +23586,12 @@
    "s": "f",
    "t": "Senior AI Engineer"
   },
+  "workday:ge-healthcare:R4050982": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Clinical AI Annotator- Part time"
+  },
   "workday:ge-healthcare:R4051077": {
    "f": "2026-12-13",
    "l": "2026-12-16",
@@ -23591,6 +23603,12 @@
    "l": "2026-12-16",
    "s": "f",
    "t": "Senior AI Engineer"
+  },
+  "workday:ge-healthcare:R4051101": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "V&V Intern"
   },
   "workday:intel:JR0281401": {
    "f": "2026-11-23",
@@ -23852,7 +23870,7 @@
   },
   "workday:intel:JR0290070": {
    "f": "2026-12-14",
-   "l": "2026-12-15",
+   "l": "2026-12-16",
    "s": "f",
    "t": "Manufacturing Technician for Intel Kiryat Gat"
   },
