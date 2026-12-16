@@ -21204,6 +21204,12 @@
    "s": "f",
    "t": "Business Operations Coordinator"
   },
+  "lever:mobileye:36a398ae-4046-422d-a951-dffdf02a106f": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Senior Technical Program Manager"
+  },
   "lever:mobileye:3846fe0f-fb31-4502-ab36-bcf7d404f973": {
    "f": "2026-11-23",
    "l": "2026-12-16",
@@ -23909,6 +23915,12 @@
    "l": "2026-12-16",
    "s": "f",
    "t": "Manufacturing Technician for Intel Kiryat Gat"
+  },
+  "workday:intel:JR0290071": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "People and Training Programs Support Student - Kiryat Gat"
   },
   "workday:intel:Spotlight Job": {
    "f": "2026-11-23",
