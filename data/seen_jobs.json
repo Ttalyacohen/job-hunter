@@ -12822,6 +12822,12 @@
    "s": "f",
    "t": "Partnerships Manager – PE Permanent | United States"
   },
+  "generic:hibob:0ec80c43cd0d7f45": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Senior Product Manager – Time off Permanent | United Kingdom"
+  },
   "generic:hibob:11788b755936c4bb": {
    "f": "2026-11-23",
    "l": "2026-12-16",
@@ -13110,11 +13116,23 @@
    "s": "f",
    "t": "Associate Sales Engineer(SMB) Permanent | United States"
   },
+  "generic:hibob:6830886231c9519b": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "VP of Sales – Nordics, Benelux & Iberia Permanent | Netherlands"
+  },
   "generic:hibob:6b4483fb534005e2": {
    "f": "2026-11-23",
    "l": "2026-12-16",
    "s": "f",
    "t": "GTM AI Engineer Permanent | Israel"
+  },
+  "generic:hibob:6b76b1d79fee8268": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Revenue Operations Business Partner, Marketing Permanent | Israel"
   },
   "generic:hibob:6bb24b5050658b30": {
    "f": "2026-11-23",
@@ -14507,6 +14525,12 @@
    "l": "2026-12-16",
    "s": "f",
    "t": "Emerging Business Account Manager"
+  },
+  "greenhouse:appsflyer:8988033002": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Emerging Business Account Executive"
   },
   "greenhouse:astera-labs:4586713005": {
    "f": "2026-11-23",
@@ -23267,6 +23291,12 @@
    "l": "2026-12-13",
    "s": "f",
    "t": "Supplier Quality Engineer"
+  },
+  "workday:flex:WD236774": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Commodity Analyst Mechanical"
   },
   "workday:flex:WD236775": {
    "f": "2026-12-13",
