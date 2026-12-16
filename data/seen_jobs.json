@@ -23196,6 +23196,12 @@
    "s": "f",
    "t": "Sales representative"
   },
+  "workday:biosense-webster-j-j:R-112137": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Product manager"
+  },
   "workday:biosense-webster-j-j:R-112572": {
    "f": "2026-11-23",
    "l": "2026-12-16",
@@ -23225,6 +23231,12 @@
    "l": "2026-12-16",
    "s": "f",
    "t": "Medical Science Liaison"
+  },
+  "workday:biosense-webster-j-j:R-115476": {
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "s": "f",
+   "t": "Supply Chain & Operations Project Manager- Temp position"
   },
   "workday:cadence:R54184": {
    "f": "2026-11-23",
