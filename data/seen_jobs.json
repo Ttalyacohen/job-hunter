@@ -10976,7 +10976,7 @@
   },
   "eightfold:microsoft:1970393557054159": {
    "f": "2026-11-23",
-   "l": "2026-11-26",
+   "l": "2026-12-17",
    "s": "f",
    "t": "Product Manager & Senior Product Manager - Microsoft Security - Multiple Roles"
   },
@@ -27917,6 +27917,12 @@
    "l": "2026-12-17",
    "s": "f",
    "t": "Product Hardware Engineer"
+  },
+  "workday:nvidia:JR2032140": {
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "s": "r",
+   "t": "System Software Engineer"
   },
   "workday:philips:562932": {
    "f": "2026-11-23",
