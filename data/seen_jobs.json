@@ -11846,7 +11846,7 @@
   },
   "generic:cyberark:04be018fedd22e0a": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Cortex XSOAR"
   },
@@ -11864,13 +11864,13 @@
   },
   "generic:cyberark:0ab35f439824548b": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Prisma Cloud"
   },
   "generic:cyberark:0be3d358ff3cf1d9": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Application Acceleration"
   },
@@ -11894,13 +11894,13 @@
   },
   "generic:cyberark:1605610729a0bdf1": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Vendor Privileged Access"
   },
   "generic:cyberark:168558e1e9609b62": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "PAN-OS"
   },
@@ -11912,7 +11912,7 @@
   },
   "generic:cyberark:19ec5db44b396f45": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Products A-Z"
   },
@@ -11924,13 +11924,13 @@
   },
   "generic:cyberark:2482419bb7149a38": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Industrial OT Security"
   },
   "generic:cyberark:265f7ee9e4734260": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Application Security"
   },
@@ -11954,19 +11954,19 @@
   },
   "generic:cyberark:2f02bfe25f21682e": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Cloud Delivered Security Services"
   },
   "generic:cyberark:36efd8c5fbadfb59": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Enterprise IoT Security"
   },
   "generic:cyberark:3fe4f4ac7d0a096d": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Software Firewalls"
   },
@@ -11984,7 +11984,7 @@
   },
   "generic:cyberark:4356d35ed53943b2": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Cortex XSIAM"
   },
@@ -11996,7 +11996,7 @@
   },
   "generic:cyberark:44fdb277e82dfad2": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Strengthen Your Defenses"
   },
@@ -12026,13 +12026,13 @@
   },
   "generic:cyberark:465f7bf4411ecf7d": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Workforce Password Management"
   },
   "generic:cyberark:498e239b0dcf1b30": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Strata Cloud Manager"
   },
@@ -12062,7 +12062,7 @@
   },
   "generic:cyberark:522be753312af556": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Unit 42 Managed Detection & Response"
   },
@@ -12074,7 +12074,7 @@
   },
   "generic:cyberark:53f217c4ec39981f": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Identity and Access Management"
   },
@@ -12092,13 +12092,13 @@
   },
   "generic:cyberark:56d5825e4d060a18": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Newsroom"
   },
   "generic:cyberark:57c963c568a968b1": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Build Your Security Strategy"
   },
@@ -12134,7 +12134,7 @@
   },
   "generic:cyberark:64916239b4ba9521": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Enterprise Data Loss Prevention"
   },
@@ -12146,7 +12146,7 @@
   },
   "generic:cyberark:67f03a8df72129e9": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Endpoint Privilege Manager"
   },
@@ -12158,25 +12158,25 @@
   },
   "generic:cyberark:6a20e217e7523fb6": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "SaaS Security"
   },
   "generic:cyberark:6ad9bff1eebc0196": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Privileged Access Management"
   },
   "generic:cyberark:6b90de40f0652f84": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Cloud Posture Security"
   },
   "generic:cyberark:6bf3c24261a08edc": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Secrets Management"
   },
@@ -12194,13 +12194,13 @@
   },
   "generic:cyberark:72f7b58f508daa3e": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "SD-WAN for NGFW"
   },
   "generic:cyberark:73d472fc736e522a": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Understand the Adversary"
   },
@@ -12212,7 +12212,7 @@
   },
   "generic:cyberark:7961bcef14d17066": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Prisma SD-WAN"
   },
@@ -12224,7 +12224,7 @@
   },
   "generic:cyberark:7df76b0135ea3b8c": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Advanced Threat Prevention"
   },
@@ -12248,7 +12248,7 @@
   },
   "generic:cyberark:852fe6d211f42b94": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Advanced URL Filtering"
   },
@@ -12314,7 +12314,7 @@
   },
   "generic:cyberark:9aa07457e1caa9c2": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Application Credentials Delivery"
   },
@@ -12326,7 +12326,7 @@
   },
   "generic:cyberark:9ac96bcb0f6de1d3": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Unified Secrets Governance"
   },
@@ -12344,19 +12344,19 @@
   },
   "generic:cyberark:a679caf64e6c95dd": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Hardware Firewalls"
   },
   "generic:cyberark:a85ef630626169dd": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Medical IoT Security"
   },
   "generic:cyberark:a8c36d5131a73f60": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Secure AI by Design"
   },
@@ -12380,7 +12380,7 @@
   },
   "generic:cyberark:aa73e7786baf1185": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Prisma Access"
   },
@@ -12392,19 +12392,19 @@
   },
   "generic:cyberark:b099ff0cc8801785": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Communities"
   },
   "generic:cyberark:b0e3a032cff5f6d7": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Blog"
   },
   "generic:cyberark:b29f17d00398d7db": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "AI Access Security"
   },
@@ -12422,7 +12422,7 @@
   },
   "generic:cyberark:b9d96cfd187afaef": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Advanced WildFire"
   },
@@ -12446,7 +12446,7 @@
   },
   "generic:cyberark:be06fb89a924361d": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Autonomous Digital Experience Management"
   },
@@ -12476,7 +12476,7 @@
   },
   "generic:cyberark:c586ead839c5a11a": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Cortex XDR"
   },
@@ -12494,19 +12494,19 @@
   },
   "generic:cyberark:c6d2d4cd76f82c63": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Respond to a Cyber Attack"
   },
   "generic:cyberark:c6f6beec8a8ab73b": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Cloud Runtime Security"
   },
   "generic:cyberark:c812e5e170646101": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Remote Browser Isolation"
   },
@@ -12614,7 +12614,7 @@
   },
   "generic:cyberark:e414c48593c95bfe": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Advanced DNS Security"
   },
@@ -12626,13 +12626,13 @@
   },
   "generic:cyberark:e50872369036e41a": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Managed XSIAM"
   },
   "generic:cyberark:e9b0af2a174b0fdc": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Next-Generation Firewalls"
   },
@@ -12662,7 +12662,7 @@
   },
   "generic:cyberark:efd403363f012b1b": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Panorama"
   },
@@ -12722,7 +12722,7 @@
   },
   "generic:cyberark:faeb89c801dc1a76": {
    "f": "2026-11-23",
-   "l": "2026-12-04",
+   "l": "2026-12-19",
    "s": "f",
    "t": "Cortex Xpanse"
   },
