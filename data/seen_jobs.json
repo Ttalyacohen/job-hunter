@@ -11172,6 +11172,12 @@
    "s": "f",
    "t": "Hardware Engineer"
   },
+  "eightfold:microsoft:1970393557131491": {
+   "f": "2026-12-20",
+   "l": "2026-12-20",
+   "s": "f",
+   "t": "Principal Technical Program Manager - Microsoft Security"
+  },
   "eightfold:microsoft:1970393557137454": {
    "f": "2026-12-16",
    "l": "2026-12-20",
@@ -27212,7 +27218,7 @@
   },
   "workday:nvidia:JR2026783": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-20",
    "s": "r",
    "t": "Advanced Software Development Engineer"
   },
