@@ -21924,6 +21924,12 @@
    "s": "f",
    "t": "AV Perception Product Manager"
   },
+  "lever:mobileye:5340f213-feba-4edf-ae92-46d53b86867e": {
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "s": "f",
+   "t": "Signal Integrity Engineer"
+  },
   "lever:mobileye:570619b3-b8ec-478c-916a-04c588feb434": {
    "f": "2026-11-23",
    "l": "2026-12-21",
@@ -26681,6 +26687,12 @@
    "l": "2026-12-20",
    "s": "f",
    "t": "Senior Security Architect"
+  },
+  "workday:nvidia:JR2021967": {
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "s": "f",
+   "t": "Design Automation Engineer"
   },
   "workday:nvidia:JR2021976": {
    "f": "2026-11-23",
