@@ -25320,6 +25320,12 @@
    "s": "f",
    "t": "Legal Intern"
   },
+  "workday:marvell:2605266": {
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "s": "f",
+   "t": "AI engineer intern"
+  },
   "workday:marvell:2605267": {
    "f": "2026-11-23",
    "l": "2026-12-20",
@@ -28476,6 +28482,12 @@
    "s": "f",
    "t": "IC Foundry Engineer"
   },
+  "workday:nvidia:JR2032349": {
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "s": "f",
+   "t": "Software Architect, GPU Networking"
+  },
   "workday:philips:562932": {
    "f": "2026-11-23",
    "l": "2026-12-21",
@@ -28556,7 +28568,7 @@
   },
   "workday:salesforce:JR351944": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Program Architect"
   },
@@ -28568,7 +28580,7 @@
   },
   "workday:salesforce:JR356679": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Senior Offensive AI Security Researcher"
   },
@@ -28580,7 +28592,7 @@
   },
   "workday:salesforce:JR362102": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Technical Architect Salesforce"
   },
@@ -28598,19 +28610,19 @@
   },
   "workday:salesforce:JR363787": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Data Foundation Account Executive - MuleSoft & Informatica"
   },
   "workday:salesforce:JR364826": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Solution Architect – Healthcare/Life Sciences"
   },
   "workday:salesforce:JR366884": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Technical Recruiter (9 month contract)"
   },
@@ -28622,7 +28634,7 @@
   },
   "workday:salesforce:JR367847": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Deployment Strategist, Hebrew Speaking"
   },
@@ -28634,7 +28646,7 @@
   },
   "workday:salesforce:JR368663": {
    "f": "2026-11-23",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Product Security Lead"
   },
@@ -28658,7 +28670,7 @@
   },
   "workday:salesforce:JR371605": {
    "f": "2026-12-14",
-   "l": "2026-12-19",
+   "l": "2026-12-21",
    "s": "f",
    "t": "Lead Software Engineer, Agentforce Observability"
   }
