@@ -27840,6 +27840,12 @@
    "s": "f",
    "t": "BlueField Platform Technical Lead"
   },
+  "workday:nvidia:JR2029297": {
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "s": "f",
+   "t": "Manager, Software Verification"
+  },
   "workday:nvidia:JR2029308": {
    "f": "2026-11-30",
    "l": "2026-12-20",
@@ -28397,6 +28403,12 @@
    "l": "2026-12-21",
    "s": "f",
    "t": "Physical Design Backend Engineer"
+  },
+  "workday:nvidia:JR2032127": {
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "s": "f",
+   "t": "Director, Firmware Design"
   },
   "workday:nvidia:JR2032134": {
    "f": "2026-12-17",
