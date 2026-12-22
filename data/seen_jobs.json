@@ -19568,7 +19568,7 @@
   },
   "greenhouse:payoneer:8246739": {
    "f": "2026-11-23",
-   "l": "2026-12-15",
+   "l": "2026-12-22",
    "s": "f",
    "t": "Senior Business Development Manager"
   },
@@ -22098,6 +22098,12 @@
    "s": "f",
    "t": "Signal Integrity Engineer"
   },
+  "lever:mobileye:5479c1db-253f-4497-8367-4a10c702fd67": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "Senior System Architect"
+  },
   "lever:mobileye:570619b3-b8ec-478c-916a-04c588feb434": {
    "f": "2026-11-23",
    "l": "2026-12-22",
@@ -23813,6 +23819,12 @@
    "l": "2026-12-22",
    "s": "f",
    "t": "Indirect Engineering Buyer"
+  },
+  "workday:applied-materials:R2635376": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "New Product Introduction and Hardware EHS"
   },
   "workday:applied-materials:R2635852": {
    "f": "2026-12-20",
