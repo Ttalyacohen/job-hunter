@@ -27348,6 +27348,12 @@
    "s": "f",
    "t": "Senior IT Enterprise Security Engineer"
   },
+  "workday:nvidia:JR2024025": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "Senior Business Solution Architect - PLM"
+  },
   "workday:nvidia:JR2024251": {
    "f": "2026-11-23",
    "l": "2026-12-20",
@@ -28764,6 +28770,12 @@
    "s": "f",
    "t": "Senior IC System Level Test Engineer"
   },
+  "workday:nvidia:JR2031858": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "Senior Product Engineering Program Manager"
+  },
   "workday:nvidia:JR2031866": {
    "f": "2026-12-16",
    "l": "2026-12-22",
@@ -28805,6 +28817,12 @@
    "l": "2026-12-21",
    "s": "f",
    "t": "IC Foundry Engineer"
+  },
+  "workday:nvidia:JR2032324": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "IC Reliability Manager"
   },
   "workday:nvidia:JR2032349": {
    "f": "2026-12-21",
