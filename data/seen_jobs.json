@@ -26598,6 +26598,12 @@
    "s": "f",
    "t": "Senior GPU Architect, Deep Learning"
   },
+  "workday:nvidia:JR2019907": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "Chip Design Verification Engineer"
+  },
   "workday:nvidia:JR2019911": {
    "f": "2026-11-23",
    "l": "2026-12-22",
@@ -28637,6 +28643,12 @@
    "l": "2026-12-22",
    "s": "f",
    "t": "Software Architect, GPU Networking"
+  },
+  "workday:nvidia:JR2032359": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "Package Integration and Manufacturability Engineer"
   },
   "workday:philips:562932": {
    "f": "2026-11-23",
