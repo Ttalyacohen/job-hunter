@@ -22110,6 +22110,12 @@
    "s": "f",
    "t": "Senior Information Systems Engineer AI & Automation"
   },
+  "lever:mobileye:6892d38a-5370-4aa4-ac42-572e9afaeb25": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "NOC Service Analyst (Student Position)"
+  },
   "lever:mobileye:6adda8cd-5563-4747-96de-305cd96ee5dd": {
    "f": "2026-11-23",
    "l": "2026-12-22",
@@ -25769,6 +25775,12 @@
    "l": "2026-12-22",
    "s": "f",
    "t": "Senior High Speed Optical Transceiver Design Engineer"
+  },
+  "workday:nvidia:JR2003290": {
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "s": "f",
+   "t": "Senior Chip Design Engineer"
   },
   "workday:nvidia:JR2003831": {
    "f": "2026-11-23",
