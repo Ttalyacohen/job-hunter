@@ -8334,6 +8334,12 @@
    "s": "f",
    "t": "Business Development Representative - NYC"
   },
+  "comeet:cyera:96.776": {
+   "f": "2026-12-23",
+   "l": "2026-12-23",
+   "s": "f",
+   "t": "Instructional Designer"
+  },
   "comeet:cyera:96.F51": {
    "f": "2026-11-23",
    "l": "2026-12-23",
@@ -8483,6 +8489,12 @@
    "l": "2026-12-23",
    "s": "f",
    "t": "Senior Director of Product Marketing, Identity Security"
+  },
+  "comeet:cyera:AA.677": {
+   "f": "2026-12-23",
+   "l": "2026-12-23",
+   "s": "f",
+   "t": "Senior Product Marketing"
   },
   "comeet:cyera:AB.276": {
    "f": "2026-11-23",
@@ -26390,7 +26402,7 @@
   },
   "workday:nvidia:JR2015270": {
    "f": "2026-11-23",
-   "l": "2026-12-20",
+   "l": "2026-12-23",
    "s": "f",
    "t": "Board Design Engineer, NVLINK"
   },
@@ -27818,7 +27830,7 @@
   },
   "workday:nvidia:JR2027271": {
    "f": "2026-11-23",
-   "l": "2026-12-20",
+   "l": "2026-12-23",
    "s": "f",
    "t": "Hardware Validation Engineer"
   },
