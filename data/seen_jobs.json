@@ -7182,6 +7182,12 @@
    "s": "f",
    "t": "Capacity Installation Technician, Data Center, Infrastructure Delivery"
   },
+  "amazon:amazon:10634386": {
+   "f": "2026-12-23",
+   "l": "2026-12-23",
+   "s": "f",
+   "t": "Junior SI/PI and Packaging Engineer"
+  },
   "amazon:amazon:3038930": {
    "f": "2026-11-23",
    "l": "2026-12-23",
@@ -27434,7 +27440,7 @@
   },
   "workday:nvidia:JR2024804": {
    "f": "2026-11-29",
-   "l": "2026-12-20",
+   "l": "2026-12-23",
    "s": "r",
    "t": "Software Developer - Networking"
   },
