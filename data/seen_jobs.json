@@ -24288,6 +24288,12 @@
    "s": "f",
    "t": "Material planning Analyst"
   },
+  "workday:flex:WD237387": {
+   "f": "2026-12-23",
+   "l": "2026-12-23",
+   "s": "f",
+   "t": "Quality Engineer-1"
+  },
   "workday:ge-healthcare:R4042375": {
    "f": "2026-11-23",
    "l": "2026-12-22",
@@ -25655,6 +25661,12 @@
    "l": "2026-12-20",
    "s": "f",
    "t": "Deputy Regional Mgr"
+  },
+  "workday:marvell:2605818": {
+   "f": "2026-12-23",
+   "l": "2026-12-23",
+   "s": "f",
+   "t": "Principal Engineer, Physical Design"
   },
   "workday:marvell:2605832": {
    "f": "2026-12-22",
