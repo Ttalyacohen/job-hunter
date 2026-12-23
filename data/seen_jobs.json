@@ -26972,7 +26972,7 @@
   },
   "workday:nvidia:JR2021407": {
    "f": "2026-11-23",
-   "l": "2026-12-20",
+   "l": "2026-12-23",
    "s": "f",
    "t": "Senior Hardware Engineer"
   },
@@ -28841,6 +28841,12 @@
    "l": "2026-12-23",
    "s": "f",
    "t": "Director, Firmware Design"
+  },
+  "workday:nvidia:JR2032133": {
+   "f": "2026-12-23",
+   "l": "2026-12-23",
+   "s": "f",
+   "t": "Physical Design Student"
   },
   "workday:nvidia:JR2032134": {
    "f": "2026-12-17",
