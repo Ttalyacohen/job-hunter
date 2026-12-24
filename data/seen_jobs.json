@@ -20298,6 +20298,12 @@
    "s": "f",
    "t": "Customer Care Specialist (JP-Speaking)"
   },
+  "greenhouse:payoneer:8508791": {
+   "f": "2026-12-24",
+   "l": "2026-12-24",
+   "s": "f",
+   "t": "DevSecOps Engineer"
+  },
   "greenhouse:payoneer:8508793": {
    "f": "2026-12-24",
    "l": "2026-12-24",
@@ -24779,6 +24785,12 @@
    "l": "2026-12-24",
    "s": "f",
    "t": "Program Manager"
+  },
+  "workday:ge-healthcare:R4051440": {
+   "f": "2026-12-24",
+   "l": "2026-12-24",
+   "s": "f",
+   "t": "AI Scientist"
   },
   "workday:intel:JR0281401": {
    "f": "2026-11-23",
