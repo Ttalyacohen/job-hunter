@@ -23874,6 +23874,12 @@
    "s": "f",
    "t": "Technical R&D Project Manager"
   },
+  "workday:applied-materials:R2631878": {
+   "f": "2026-12-24",
+   "l": "2026-12-24",
+   "s": "f",
+   "t": "New Product Mfg Engineer"
+  },
   "workday:applied-materials:R2631898": {
    "f": "2026-11-23",
    "l": "2026-12-24",
@@ -29168,7 +29174,7 @@
   },
   "workday:salesforce:JR353563": {
    "f": "2026-11-23",
-   "l": "2026-12-23",
+   "l": "2026-12-24",
    "s": "f",
    "t": "Lead / Senior Offensive Security Engineer (Offsec AI Team)"
   },
