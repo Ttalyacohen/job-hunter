@@ -16710,6 +16710,12 @@
    "s": "f",
    "t": "Marketing Events Manager"
   },
+  "greenhouse:axonius:8244048003": {
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "s": "f",
+   "t": "Enterprise Account Executive"
+  },
   "greenhouse:cato-networks:4352164101": {
    "f": "2026-11-23",
    "l": "2026-12-28",
@@ -27749,6 +27755,12 @@
    "l": "2026-12-28",
    "s": "f",
    "t": "Senior Chip Architect"
+  },
+  "workday:nvidia:JR2023094": {
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "s": "f",
+   "t": "Machine Learning Researcher, Chip Design"
   },
   "workday:nvidia:JR2023127": {
    "f": "2026-11-23",
