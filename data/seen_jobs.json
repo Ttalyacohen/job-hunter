@@ -9078,6 +9078,12 @@
    "s": "f",
    "t": "Customer Business Executive (CBE)"
   },
+  "comeet:k2view:87.77B": {
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "s": "f",
+   "t": "SecOps Engineer"
+  },
   "comeet:k2view:A6.775": {
    "f": "2026-12-23",
    "l": "2026-12-29",
@@ -27254,7 +27260,7 @@
   },
   "workday:nvidia:JR2019129": {
    "f": "2026-11-23",
-   "l": "2026-12-28",
+   "l": "2026-12-29",
    "s": "f",
    "t": "Critical Component Product Engineer"
   },
