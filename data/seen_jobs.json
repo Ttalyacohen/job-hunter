@@ -11844,6 +11844,12 @@
    "s": "f",
    "t": "VLSI Product Engineer"
   },
+  "generic:apple:225c92afe5869da3": {
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "s": "r",
+   "t": "CAD Software Developer Engineer"
+  },
   "generic:apple:3fd68b5910663d4b": {
    "f": "2026-11-23",
    "l": "2026-12-03",
@@ -26456,7 +26462,7 @@
   },
   "workday:medtronic:R84212": {
    "f": "2026-12-27",
-   "l": "2026-12-28",
+   "l": "2026-12-29",
    "s": "f",
    "t": "Algorithm Test Engineer – Student Position"
   },
