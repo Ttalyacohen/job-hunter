@@ -25272,6 +25272,12 @@
    "s": "f",
    "t": "AI Scientist"
   },
+  "workday:ge-healthcare:R4051581": {
+   "f": "2026-12-30",
+   "l": "2026-12-30",
+   "s": "f",
+   "t": "Molecular Imaging Physicist"
+  },
   "workday:ge-healthcare:R4051738": {
    "f": "2026-12-29",
    "l": "2026-12-30",
@@ -28574,7 +28580,7 @@
   },
   "workday:nvidia:JR2027241": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior RDMA Research Architect"
   },
