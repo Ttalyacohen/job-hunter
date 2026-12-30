@@ -13212,6 +13212,12 @@
    "s": "f",
    "t": "简体中文"
   },
+  "generic:hibob:003a2c4b48566f5b": {
+   "f": "2026-12-30",
+   "l": "2026-12-30",
+   "s": "f",
+   "t": "Implementation Manager Permanent | United States"
+  },
   "generic:hibob:03069703f7372442": {
    "f": "2026-11-23",
    "l": "2026-12-24",
@@ -18410,7 +18416,7 @@
   },
   "greenhouse:jfrog:7275887": {
    "f": "2026-11-29",
-   "l": "2026-12-27",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Software Engineer - JFrog Security"
   },
@@ -19130,7 +19136,7 @@
   },
   "greenhouse:jfrog:8497707": {
    "f": "2026-12-20",
-   "l": "2026-12-20",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Full-Stack Engineer - JFrog Security"
   },
