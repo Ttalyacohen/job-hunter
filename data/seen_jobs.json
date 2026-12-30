@@ -7230,6 +7230,12 @@
    "s": "f",
    "t": "Software Embedded Manager, Annapurna Labs"
   },
+  "amazon:amazon:10638358": {
+   "f": "2026-12-30",
+   "l": "2026-12-30",
+   "s": "f",
+   "t": "PCIe System Engineer, MLIL Platfom Team"
+  },
   "amazon:amazon:10638361": {
    "f": "2026-12-29",
    "l": "2026-12-30",
@@ -18120,6 +18126,12 @@
    "s": "f",
    "t": "Sales Director"
   },
+  "greenhouse:fireblocks:4729555006": {
+   "f": "2026-12-30",
+   "l": "2026-12-30",
+   "s": "f",
+   "t": "Director of Sales, Strategic Accounts"
+  },
   "greenhouse:fireblocks:4730676006": {
    "f": "2026-11-24",
    "l": "2026-12-30",
@@ -24794,13 +24806,13 @@
   },
   "workday:cadence:R54184": {
    "f": "2026-11-23",
-   "l": "2026-12-27",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Application Engineer - Custom IC"
   },
   "workday:cadence:R55844": {
    "f": "2026-11-23",
-   "l": "2026-12-27",
+   "l": "2026-12-30",
    "s": "f",
    "t": "HW Application Engineer – FPGA"
   },
@@ -26456,73 +26468,73 @@
   },
   "workday:medtronic:R66899": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Manufacturing Supervisor"
   },
   "workday:medtronic:R72822": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Quality Program Engineer"
   },
   "workday:medtronic:R74585": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior Digital Product Manager – SW Platform"
   },
   "workday:medtronic:R75596": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Software Verification Engineer"
   },
   "workday:medtronic:R75716": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Software QA Automation Engineer"
   },
   "workday:medtronic:R75722": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Software QA Automation Engineer"
   },
   "workday:medtronic:R76369": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Windows DevOps Engineer"
   },
   "workday:medtronic:R76497": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior Mechanical Design Engineer"
   },
   "workday:medtronic:R77275": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior Test Engineer"
   },
   "workday:medtronic:R77436": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Mechanical Engineering Manager"
   },
   "workday:medtronic:R77855": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior Systems Engineer"
   },
   "workday:medtronic:R77926": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior Analog and RF Engineer"
   },
@@ -26540,7 +26552,7 @@
   },
   "workday:medtronic:R78369": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Junior Engineering Technician - temporary position (1-year contract)"
   },
@@ -26558,7 +26570,7 @@
   },
   "workday:medtronic:R79321": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Manufacturing Quality Engineer - temporary position (1-year contract)"
   },
@@ -26576,19 +26588,19 @@
   },
   "workday:medtronic:R80633": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior Software Engineer"
   },
   "workday:medtronic:R81013": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Senior Computer Vision & AI Algorithm Engineer"
   },
   "workday:medtronic:R81317": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Principal Product Security Engineer"
   },
@@ -26618,13 +26630,13 @@
   },
   "workday:medtronic:R83021": {
    "f": "2026-12-01",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Assembler"
   },
   "workday:medtronic:R83035": {
    "f": "2026-12-01",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Assembler"
   },
@@ -26642,7 +26654,7 @@
   },
   "workday:medtronic:R84212": {
    "f": "2026-12-27",
-   "l": "2026-12-29",
+   "l": "2026-12-30",
    "s": "f",
    "t": "Algorithm Test Engineer – Student Position"
   },
