@@ -19326,6 +19326,12 @@
    "s": "f",
    "t": "Account Executive"
   },
+  "greenhouse:jfrog:8522164": {
+   "f": "2026-12-31",
+   "l": "2026-12-31",
+   "s": "f",
+   "t": "Vulnerability Researcher"
+  },
   "greenhouse:outbrain:4639440101": {
    "f": "2026-11-23",
    "l": "2026-12-28",
@@ -25160,7 +25166,7 @@
   },
   "workday:ge-healthcare:R4047165": {
    "f": "2026-11-23",
-   "l": "2026-12-30",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Program Manager"
   },
