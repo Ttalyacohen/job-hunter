@@ -24806,7 +24806,7 @@
   },
   "workday:biosense-webster-j-j:R-112573": {
    "f": "2026-11-23",
-   "l": "2026-12-26",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Associate Product Specialist- Center"
   },
@@ -28967,6 +28967,12 @@
    "l": "2026-12-31",
    "s": "f",
    "t": "Senior Software Architect, DSX AIR"
+  },
+  "workday:nvidia:JR2028808": {
+   "f": "2026-12-31",
+   "l": "2026-12-31",
+   "s": "f",
+   "t": "Manager, Data Analytics — AI Infrastructure"
   },
   "workday:nvidia:JR2028811": {
    "f": "2026-11-23",
