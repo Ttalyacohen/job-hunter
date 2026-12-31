@@ -19320,6 +19320,12 @@
    "s": "f",
    "t": "Account Executive, Public Sector"
   },
+  "greenhouse:jfrog:8517428": {
+   "f": "2026-12-31",
+   "l": "2026-12-31",
+   "s": "f",
+   "t": "Senior Software Engineer"
+  },
   "greenhouse:jfrog:8522048": {
    "f": "2026-12-30",
    "l": "2026-12-31",
@@ -27815,6 +27821,12 @@
    "l": "2026-12-31",
    "s": "f",
    "t": "Senior Software Infra Architect"
+  },
+  "workday:nvidia:JR2021271": {
+   "f": "2026-12-31",
+   "l": "2026-12-31",
+   "s": "f",
+   "t": "Senior AI Network Modeling Architect"
   },
   "workday:nvidia:JR2021309": {
    "f": "2026-11-23",
