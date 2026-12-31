@@ -25368,6 +25368,12 @@
    "s": "f",
    "t": "Molecular Imaging Physicist"
   },
+  "workday:ge-healthcare:R4051659": {
+   "f": "2026-12-31",
+   "l": "2026-12-31",
+   "s": "f",
+   "t": "System Engineer"
+  },
   "workday:ge-healthcare:R4051738": {
    "f": "2026-12-29",
    "l": "2026-12-31",
@@ -25382,43 +25388,43 @@
   },
   "workday:intel:JR0285887": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Senior ASIC DFT Engineer"
   },
   "workday:intel:JR0285888": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Senior ASIC Verification Engineer"
   },
   "workday:intel:JR0285891": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Security Hardware Integration Engineer"
   },
   "workday:intel:JR0286006": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Security Researcher Technical Lead"
   },
   "workday:intel:JR0287165": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Module Engineering Technician for Intel Kiryat Gat"
   },
   "workday:intel:JR0287282": {
    "f": "2026-12-03",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Construction Project Manager"
   },
   "workday:intel:JR0287310": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Senior CPU Logic Design Engineer"
   },
@@ -25448,79 +25454,79 @@
   },
   "workday:intel:JR0288169": {
    "f": "2026-11-24",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Software Applications Engineering Student"
   },
   "workday:intel:JR0288341": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Senior System Validation and Integration Engineer"
   },
   "workday:intel:JR0288343": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "PnP System Validation and Integration Engineer"
   },
   "workday:intel:JR0288531": {
    "f": "2026-11-24",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Haifa Lab support student"
   },
   "workday:intel:JR0288605": {
    "f": "2026-11-23",
-   "l": "2026-12-30",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Manufacturing Technician for Intel Kiryat Gat"
   },
   "workday:intel:JR0288787": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Supply Chain Analyst"
   },
   "workday:intel:JR0289021": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Project Cost Engineer"
   },
   "workday:intel:JR0289024": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Analytical Chemistry Lab Technician"
   },
   "workday:intel:JR0289033": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Analytical Chemistry Lab Engineer"
   },
   "workday:intel:JR0289113": {
    "f": "2026-11-29",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "System Engineering student for Intel Kiryat Gat"
   },
   "workday:intel:JR0289115": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Practical Engineering Student for Intel Kiryat Gat"
   },
   "workday:intel:JR0289122": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Production ME Student for Intel Kiryat Gat"
   },
   "workday:intel:JR0289159": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Mechanical\\Materials\\Chemical Engineering Student for Intel Kiryat Gat"
   },
@@ -25538,43 +25544,43 @@
   },
   "workday:intel:JR0289256": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Font End/RTL experience Design Engineer for the MSID Team"
   },
   "workday:intel:JR0289260": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Senior CPU Logic Design Engineer"
   },
   "workday:intel:JR0289366": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Industrial Engineering and Management Student"
   },
   "workday:intel:JR0289401": {
    "f": "2026-11-25",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Software student for low-level code development"
   },
   "workday:intel:JR0289412": {
    "f": "2026-11-25",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "AI Algorithms & GPU Performance Engineer"
   },
   "workday:intel:JR0289415": {
    "f": "2026-11-25",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Senior AI Algorithms & GPU Performance Engineer"
   },
   "workday:intel:JR0289420": {
    "f": "2026-12-01",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "CPU Physical Design Engineer"
   },
@@ -25592,7 +25598,7 @@
   },
   "workday:intel:JR0289541": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Logic Design Team Lead\\Manager"
   },
@@ -25610,25 +25616,25 @@
   },
   "workday:intel:JR0289601": {
    "f": "2026-11-26",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "CPU Silicon Debug Engineer"
   },
   "workday:intel:JR0289613": {
    "f": "2026-11-27",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "SOC Functional Validation Engineer"
   },
   "workday:intel:JR0289701": {
    "f": "2026-12-01",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Layout Student"
   },
   "workday:intel:JR0289839": {
    "f": "2026-12-10",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "FAB 28 Capital Strategic Planning data analyst - Msc Student position"
   },
@@ -25640,7 +25646,7 @@
   },
   "workday:intel:JR0290070": {
    "f": "2026-12-14",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Manufacturing Technician for Intel Kiryat Gat"
   },
@@ -25652,7 +25658,7 @@
   },
   "workday:intel:JR0290156": {
    "f": "2026-12-21",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Ultra Pure Water Engineer - Kiryat Gat"
   },
@@ -25670,19 +25676,19 @@
   },
   "workday:intel:JR0290238": {
    "f": "2026-12-21",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Facilities Chemical/Mechanical Engineer - Kiryat Gat"
   },
   "workday:intel:JR0290244": {
    "f": "2026-12-21",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Gas Engineer - Kiryat Gat"
   },
   "workday:intel:JR0290256": {
    "f": "2026-12-20",
-   "l": "2026-12-30",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Practical Engineering Student for Mechanical Team – Kiryat Gat"
   },
@@ -25700,7 +25706,7 @@
   },
   "workday:intel:Spotlight Job": {
    "f": "2026-11-23",
-   "l": "2026-12-29",
+   "l": "2026-12-31",
    "s": "f",
    "t": "Senior Post Silicon CPU Debug Engineer"
   },
