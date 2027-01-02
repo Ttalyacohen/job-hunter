@@ -24884,13 +24884,13 @@
   },
   "workday:cadence:R54184": {
    "f": "2026-11-23",
-   "l": "2026-12-31",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Application Engineer - Custom IC"
   },
   "workday:cadence:R55844": {
    "f": "2026-11-23",
-   "l": "2026-12-31",
+   "l": "2027-01-02",
    "s": "f",
    "t": "HW Application Engineer – FPGA"
   },
@@ -24926,25 +24926,25 @@
   },
   "workday:flex:WD226787": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Program Administrator"
   },
   "workday:flex:WD228816": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Quality Engineer"
   },
   "workday:flex:WD229415": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "r",
    "t": "Systems Engineer"
   },
   "workday:flex:WD229805": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Product Engineer"
   },
@@ -24956,7 +24956,7 @@
   },
   "workday:flex:WD230276": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Systems Engineer"
   },
@@ -24968,7 +24968,7 @@
   },
   "workday:flex:WD230441": {
    "f": "2026-12-15",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Material Quotation Analyst"
   },
@@ -24980,25 +24980,25 @@
   },
   "workday:flex:WD231610": {
    "f": "2026-12-03",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Quality Engineer-1"
   },
   "workday:flex:WD232331": {
    "f": "2026-12-01",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Quality Engineer"
   },
   "workday:flex:WD232332": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Program Administrator"
   },
   "workday:flex:WD233457": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Material Planning Analyst"
   },
@@ -25010,43 +25010,43 @@
   },
   "workday:flex:WD233534": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Engineering Account Manager"
   },
   "workday:flex:WD234324": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "MATERIAL PLANNING ANALIST"
   },
   "workday:flex:WD234348": {
    "f": "2026-11-25",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Material Quotation Analyst"
   },
   "workday:flex:WD234941": {
    "f": "2026-12-08",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Program Administrator"
   },
   "workday:flex:WD235681": {
    "f": "2026-12-02",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Material Planning Analyst"
   },
   "workday:flex:WD235825": {
    "f": "2026-12-09",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Supplier Quality Engineer"
   },
   "workday:flex:WD236774": {
    "f": "2026-12-16",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Commodity Analyst Mechanical"
   },
@@ -25058,31 +25058,31 @@
   },
   "workday:flex:WD236821": {
    "f": "2026-12-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Program Administrator"
   },
   "workday:flex:WD237387": {
    "f": "2026-12-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Quality Engineer-1"
   },
   "workday:flex:WD237715": {
    "f": "2026-12-24",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Materials Planning Supervisor"
   },
   "workday:flex:WD237795": {
    "f": "2026-12-29",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Program Administrator"
   },
   "workday:ge-healthcare:R4042375": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Senior AI Engineer"
   },
@@ -25100,19 +25100,19 @@
   },
   "workday:ge-healthcare:R4044655": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Clinical Applications Specialist – MICT (One-Year Contract, Option to Extend)"
   },
   "workday:ge-healthcare:R4045017": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Senior System Engineer"
   },
   "workday:ge-healthcare:R4045030": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Lead Clinical Applications Engineer"
   },
@@ -25124,7 +25124,7 @@
   },
   "workday:ge-healthcare:R4045716": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Senior Software Engineer - JAVA"
   },
@@ -25136,25 +25136,25 @@
   },
   "workday:ge-healthcare:R4045928": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "n",
    "t": "Algorithm Software Engineer"
   },
   "workday:ge-healthcare:R4046192": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Clinical Applications Engineer"
   },
   "workday:ge-healthcare:R4046352": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Clinical AI Lead"
   },
   "workday:ge-healthcare:R4046361": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Data & AI Platform Team Leader"
   },
@@ -25166,13 +25166,13 @@
   },
   "workday:ge-healthcare:R4046372": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Clinical AI Annotator- Part time"
   },
   "workday:ge-healthcare:R4046558": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Advanced Manufacturing Engineer"
   },
@@ -25220,13 +25220,13 @@
   },
   "workday:ge-healthcare:R4048432": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "V&V Intern"
   },
   "workday:ge-healthcare:R4048478": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Production Associate"
   },
@@ -25250,7 +25250,7 @@
   },
   "workday:ge-healthcare:R4049377": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Mechanical Engineer"
   },
@@ -25268,7 +25268,7 @@
   },
   "workday:ge-healthcare:R4049718": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Warehouse Associate"
   },
@@ -25286,31 +25286,31 @@
   },
   "workday:ge-healthcare:R4049962": {
    "f": "2026-11-26",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Lead Service Integrator"
   },
   "workday:ge-healthcare:R4050004": {
    "f": "2026-11-24",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Sr Staff AI Platform Architect"
   },
   "workday:ge-healthcare:R4050009": {
    "f": "2026-11-26",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Documentation Engineer"
   },
   "workday:ge-healthcare:R4050062": {
    "f": "2026-11-26",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Clinical AI Scientist"
   },
   "workday:ge-healthcare:R4050176": {
    "f": "2026-11-26",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Payroll Specialist Israel"
   },
@@ -26444,19 +26444,19 @@
   },
   "workday:marvell:2604487": {
    "f": "2026-11-25",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Design Verification - Intern"
   },
   "workday:marvell:2604495": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "System Chip Validation Intern"
   },
   "workday:marvell:2604496": {
    "f": "2026-12-06",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Software/Firmware Engineering Intern"
   },
@@ -26474,7 +26474,7 @@
   },
   "workday:marvell:2604877": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "System Validation Senior Staff Engineer"
   },
@@ -26486,7 +26486,7 @@
   },
   "workday:marvell:2605116": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Legal Intern"
   },
@@ -26498,13 +26498,13 @@
   },
   "workday:marvell:2605267": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "AI research intern"
   },
   "workday:marvell:2605309": {
    "f": "2026-11-23",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Associate Project Analyst Professional- student position"
   },
@@ -26528,7 +26528,7 @@
   },
   "workday:marvell:2605729": {
    "f": "2026-12-17",
-   "l": "2027-01-01",
+   "l": "2027-01-02",
    "s": "f",
    "t": "Deputy Regional Mgr"
   },
